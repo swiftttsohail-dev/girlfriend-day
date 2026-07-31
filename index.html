@@ -309,7 +309,7 @@ font-weight:bold;
 
 <section class="slideshow">
 
-<img id="slide" src="images/1.jpg">
+<img id="slide" src="images/IMG-20260729-WA0048.jpg">
 
 </section>
 
@@ -485,11 +485,23 @@ this.style.display="none";
 }
 
 </script>
-<div class="slideshow">
-  <div class="slide" style="background-image:url('images/IMG-20260729-WA0048.jpg')"></div>
-  <div class="slide" style="background-image:url('images/IMG-20260730-WA0025.jpg')"></div>
-  <div class="slide" style="background-image:url('images/IMG-20260730-WA0028.jpg')"></div>
-</div>
+<script>
+const images = [
+  "images/IMG-20260729-WA0048.jpg",
+  "images/IMG-20260730-WA0025.jpg",
+  "images/IMG-20260730-WA0028.jpg",
+  "images/IMG_20260718_100441_651.jpg",
+  "images/IMG_20260722_113016_144.jpg"
+];
+
+let index = 0;
+const slide = document.getElementById("slide");
+
+setInterval(() => {
+  index = (index + 1) % images.length;
+  slide.src = images[index];
+}, 2000);
+</script>
   
 </body>
 
